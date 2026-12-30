@@ -1,0 +1,15 @@
+# Large binary audio / model artifacts (generated or fetched by setup scripts).
+# They stay in the local workspace but are not committed to git.
+Munmun.mp3
+*.mp3
+*.opus
+*.onnx
+*.npy
+*.wav
+work/
+tts_engine/models/
+tts_engine/words_raw_bn.json
+
+# Python
+__pycache__/
+*.py[cod]
